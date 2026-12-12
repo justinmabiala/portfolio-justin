@@ -1,0 +1,38 @@
+.login{min-height:100dvh;display:grid;place-items:center;padding:1.25rem}
+.login form{width:min(400px,100%)}
+.login h1{font-size:2rem}
+.admin{display:grid;grid-template-columns:230px minmax(0,1fr);min-height:100dvh}
+.sidebar{background:var(--alt);border-right:1px solid var(--line);padding:1.25rem}
+.sidebar nav{display:flex;flex-direction:column;margin-top:1.5rem}
+.sidebar nav a{padding:.55rem 0;color:var(--strong);text-decoration:none}
+.sidebar nav a:hover{text-decoration:underline}
+.topbar{display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:1rem;padding:.75rem 1.5rem;border-bottom:1px solid var(--line)}
+.admin-main{padding:1.5rem;max-width:1000px}
+.admin h1{font-size:2rem}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:1rem}
+.head h1{margin:0}
+.stats{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:1rem}
+.stats li{display:flex;flex-direction:column}
+.stats b{font:700 2.5rem/1.2 var(--display);color:var(--strong)}
+.stats span{color:var(--muted);font-size:.9rem}
+.toolbar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
+.admin .toolbar input,.admin .toolbar select{width:auto;flex:1 1 180px}
+.table{overflow-x:auto}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:.75rem .6rem;border-bottom:1px solid var(--line)}
+.link-danger{background:none;border:0;color:var(--danger);font:600 .95rem var(--sans);text-decoration:underline;cursor:pointer;min-height:40px}
+.admin-form{display:flex;flex-direction:column;gap:1.1rem}
+.admin-form fieldset{border:0;padding:0;margin:0}
+.admin-form legend{font-weight:700;color:var(--strong);padding:0;margin-bottom:.4rem}
+.checks label,.check{display:flex;align-items:center;gap:.5rem;font-weight:500}
+.checks input,.check input{width:1.2rem;height:1.2rem}
+.alert{border:1px solid currentColor;border-radius:10px;padding:.7rem 1rem;list-style-position:inside;margin:0 0 1rem}
+.alert.ok{color:var(--ok)}.alert.ko{color:var(--danger)}
+.message{margin-bottom:.75rem}
+.message summary{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;cursor:pointer;color:var(--strong)}
+.message .body{white-space:pre-wrap;margin-top:1rem}
+@media (max-width:760px){
+  .admin{grid-template-columns:minmax(0,1fr);align-content:start}
+  .sidebar nav{flex-direction:row;flex-wrap:wrap;gap:0 1rem;margin-top:.75rem}
+  .admin .row{grid-template-columns:minmax(0,1fr)}
+}
